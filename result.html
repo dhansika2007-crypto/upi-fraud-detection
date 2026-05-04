@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UPI Fraud Detector - Result</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <h1>Fraud Detection Result</h1>
+  </header>
+
+  <main class="container">
+    <section class="card result-card">
+      <p>Fraud Score: <strong id="fraudScore">-</strong></p>
+      <p>Risk Level: <strong id="riskLevel">-</strong></p>
+      <p>Status: <strong id="statusText">-</strong></p>
+      <p id="alertText">Alert pending</p>
+      <button type="button" onclick="window.location.href='transaction.html'">Try Another Transaction</button>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

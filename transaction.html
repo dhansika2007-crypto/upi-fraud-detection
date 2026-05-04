@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UPI Fraud Detector - Transaction</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <h1>Transaction Input</h1>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <form id="transactionForm">
+        <label for="amount">Amount (INR)</label>
+        <input id="amount" name="amount" type="number" min="1" placeholder="4500" required>
+
+        <label for="frequency">Transaction Frequency</label>
+        <select id="frequency" name="frequency" required>
+          <option value="low">Low</option>
+          <option value="medium">Medium</option>
+          <option value="high">High</option>
+        </select>
+
+        <label for="locationChange">Location Changed?</label>
+        <select id="locationChange" name="locationChange" required>
+          <option value="no">No</option>
+          <option value="yes">Yes</option>
+        </select>
+
+        <button type="submit">Extract Features</button>
+      </form>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UPI Fraud Detector - Features</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <h1>Feature Extraction</h1>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <p>Transaction Frequency: <strong id="featureFrequency">-</strong></p>
+      <p>Avg Amount: <strong id="featureAmount">-</strong></p>
+      <p>Location Change: <strong id="featureLocation">-</strong></p>
+      <p>Unusual Amount: <strong id="featureUnusual">-</strong></p>
+      <button id="runModelBtn" type="button">Run ML Model</button>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
